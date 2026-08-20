@@ -1,5 +1,5 @@
 # KaStack Message Intelligence — L2
-
+(https://kastack-message-intelligence-l2-ffzk74yiwmvhn8pjqegzwm.streamlit.app/)
 An explainable local NLP system that extends the L1 message-intelligence pipeline with:
 
 - Priority and action scoring
