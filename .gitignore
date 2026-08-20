@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Supplied datasets - NEVER publish
+messages.csv
+l2_messages.csv
+l2_demo_messages.csv
+l2_demo_queries.csv
+mandatory_demo_ids.csv
+mandatory_test_ids.csv
+
+# Local generated outputs
+outputs/
+test_outputs/
+test_l2/
+*.log
+
+# Benchmark temporary files
+benchmark_outputs/ 
+
+demo_messages_sanitized.csv
+l2_outputs/
